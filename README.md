@@ -190,3 +190,5 @@ This project is designed to help students learn:
 
 This project is intended for educational and academic use.
 Any real-world deployment must comply with applicable privacy and child protection regulations.
+
+Untuk server penyimpanan 'Set Rumah' dan pemantauan lokasi, implementasi prototipe saat ini menggunakan cloud Firebase Realtime Database. Titik rumah disimpan di path rules/child1/homeLocation, sedangkan koordinat anak dibaca secara real-time oleh aplikasi role Orang Tua dan ditampilkan dalam bentuk pin di peta Leaflet lengkap dengan radius geofence
